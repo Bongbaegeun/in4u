@@ -1,0 +1,48 @@
+인포유 BXG 셋팅
+
+1. web 소스 : https://dev.azure.com/in4ucloud/InSoft%20BXG%20Ver3/_git/BXG_VER3_WEB
+ - branch : inHaNoiDev
+ - 계정 정보 : jehkim@in-soft.co.kr
+ - azure Auth 필요
+ - .env 설정
+   VITE_ENV=development
+   VITE_APP_TITLE="BXG ver.3 (DEV)"
+   VITE_CLIENT_ID=1b96f170-2d4f-4593-b8ea-ad3cc51beb65
+   VITE_TENANT_ID=3026e9ae-1c6f-48bc-aa40-711484d97639
+   VITE_SERVICE_URL=https://app-insoft-bxg-api.azurewebsites.net/
+   VITE_SERVICE_URL_WS=wss://app-insoft-bxg-api.azurewebsites.net/ 
+ - 구동
+   npm install
+   npm run dev
+   http://localhost:3000/login
+ - Front-end
+  •	Language : React
+  • core module : react 17.x,  ...
+  • development environment
+  •	node : v20.18.2
+  •	npm : 10.8.2
+
+
+2. 개발서버URL : https://app-insoft-bxg-web.azurewebsites.net/login
+
+3. Figma
+ https://www.figma.com/design/vSHyAqlvNwrI3Q8F3Mss0E/BXG_UI-%EC%A7%84%ED%96%89-%EC%A4%91_%ED%99%95%EC%9D%B8%EC%9A%A9-?node-id=0-1
+
+4. 계정정보
+ 관리자(아이엔소프트BXG1) : BXG_insoft_User1@in4ucloud.com / in4u@@123
+ 일반(아이엔소프트BXG2) : BXG_insoft_User2@in4ucloud.com / in4u@@124
+ 일반(아이엔소프트BXG3) : BXG_insoft_User3@in4ucloud.com / in4u@@124
+
+ 일반(아이엔소프트BXG4) : BXG_insoft_User4@in4ucloud.com / in4u@@123
+ 일반(아이엔소프트BXG5) : BXG_insoft_User5@in4ucloud.com / in4u@@123
+ 일반(아이엔소프트BXG6) : BXG_insoft_User6@in4ucloud.com / in4u@@123
+
+5. Wifi 설정
+ - INSOFT-15F-Office
+
+
+python -m uvicorn app.app:app --port 3100 --env-file .\.env.local
+python -m uvicorn app.app:app --port 3100 --reload --log-level debug --access-log --env-file .\.env.local
+
+
+
